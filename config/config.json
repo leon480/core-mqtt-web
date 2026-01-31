@@ -1,0 +1,10 @@
+{
+    "broker": {
+        "host": "localhost",
+        "port": 1883,
+        "clientId": "core-mqtt-web"
+    },
+    "web": {
+        "port": 3000
+    }
+}

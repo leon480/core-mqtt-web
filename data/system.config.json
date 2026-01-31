@@ -1,0 +1,12 @@
+{
+  "broker": {
+    "host": "localhost",
+    "port": 1883
+  },
+  "web": {
+    "port": 3000
+  },
+  "setup": {
+    "mode": "manual"
+  }
+}
